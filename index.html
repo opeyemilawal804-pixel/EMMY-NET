@@ -1,0 +1,452 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EMMY-NET Learning Centre provides preparation for JAMB, WAEC, NECO, GCE and Post-UTME examinations.">
+  <title>EMMY-NET Learning Centre | Learn. Grow. Succeed.</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Announcement -->
+  <div class="announcement">
+    <p>WELCOME TO EMMY-NET LEARNING CENTRE</p>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar container">
+
+      <a href="#home" class="logo">
+        <span class="logo-icon">E</span>
+        <span>EMMY-NET <small>LEARNING CENTRE</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#learning">Learning Experience</a>
+        <a href="#faq">FAQs</a>
+        <a href="#enrol" class="nav-button">Enquire Now</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Cinematic moving classroom hero -->
+    <section class="hero" id="home">
+
+      <video class="hero-video" autoplay muted loop playsinline
+        poster="classroom-poster.jpg">
+        <source src="classroom.mp4" type="video/mp4">
+        Your browser does not support background video.
+      </video>
+
+      <div class="hero-shade"></div>
+
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <span class="eyebrow">
+            YOUR JOURNEY TO ACADEMIC EXCELLENCE
+          </span>
+
+          <h1>WELCOME TO EMMY-NET<br><span>Education That Helps You Move Forward.</span></h1>
+
+          <p>At EMMY-NET Learning Centre, we believe that every student deserves an opportunity to learn, improve and prepare confidently for important examinations.</p>
+
+          <div class="hero-actions">
+            <a href="#programmes" class="button button-gold">
+              Explore Programmes <span>→</span>
+            </a>
+
+            <a href="#enrol" class="button button-outline">
+              Enquire About Classes
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span class="live-dot"></span>
+            LEARNING. PREPARATION. EXCELLENCE.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom">
+        <span>JAMB • WAEC • NECO • GCE</span>
+        <a href="#about">DISCOVER EMMY-NET &#8595;</a>
+      </div>
+
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro section-padding" id="about">
+      <div class="container intro-grid">
+
+        <div class="intro-heading reveal">
+          <span class="section-label">WELCOME TO EMMY-NET</span>
+          <h2>Education That Helps You Move Forward.</h2>
+        </div>
+
+        <div class="intro-text reveal">
+          <p>
+            At EMMY-NET Learning Centre, we believe that every
+            student deserves an opportunity to learn, improve
+            and prepare confidently for important examinations.
+          </p>
+
+          <p>
+            Our learning programmes are designed around
+            examination preparation, understanding and
+            academic development.
+          </p>
+
+          <a href="#learning" class="text-link">
+            Discover our learning approach →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Programmes -->
+    <section class="experience-section" id="experience">
+  <div class="experience-heading">
+    <span class="experience-label">THE EMMY-NET EXPERIENCE</span>
+    <h2>More Than Lessons. A Better Learning Journey.</h2>
+    <p>Learning is about understanding, asking questions, practising and building confidence.</p>
+  </div>
+
+  <div class="experience-cards">
+    <article class="experience-card">
+      <span class="experience-number">01</span>
+      <h3>Guided Learning</h3>
+      <p>Learn with structured teaching and academic guidance.</p>
+    </article>
+
+    <article class="experience-card">
+      <span class="experience-number">02</span>
+      <h3>Examination Preparation</h3>
+      <p>Focus on the knowledge and practice needed for examinations.</p>
+    </article>
+
+    <article class="experience-card">
+      <span class="experience-number">03</span>
+      <h3>Student Development</h3>
+      <p>Build confidence and develop better learning habits.</p>
+    </article>
+  </div>
+
+  <div class="experience-classroom">
+    <img src="classroom-learning.svg"
+         alt="Teacher guiding students during a classroom lesson">
+    <div class="experience-message">
+      <span>THE POWER OF LEARNING</span>
+      <h2>Every lesson brings you closer.</h2>
+    </div>
+  </div>
+</section>
+<section class="programmes section-padding" id="programmes">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">OUR PROGRAMMES</span>
+          <h2>Prepare For Your Next Big Achievement.</h2>
+          <p>Explore the examination preparation programmes available.</p>
+        </div>
+
+        <div class="programme-grid">
+
+          <article class="programme-card reveal">
+            <div class="card-number">01</div>
+            <div class="programme-icon">&#10022;</div>
+            <h3>JAMB / UTME</h3>
+            <p>Prepare for your university entrance examination with focused lessons and guided practice.</p>
+            <a href="#enrol" data-programme="JAMB / UTME">Enquire now →</a>
+          </article>
+
+          <article class="programme-card reveal">
+            <div class="card-number">02</div>
+            <div class="programme-icon">&#9998;</div>
+            <h3>WAEC</h3>
+            <p>Build your subject knowledge and prepare confidently for your WAEC examinations.</p>
+            <a href="#enrol" data-programme="WAEC">Enquire now →</a>
+          </article>
+
+          <article class="programme-card reveal">
+            <div class="card-number">03</div>
+            <div class="programme-icon">&#9678;</div>
+            <h3>NECO</h3>
+            <p>Strengthen your understanding and prepare effectively for your NECO examinations.</p>
+            <a href="#enrol" data-programme="NECO">Enquire now →</a>
+          </article>
+
+          <article class="programme-card reveal">
+            <div class="card-number">04</div>
+            <div class="programme-icon">&#9671;</div>
+            <h3>GCE</h3>
+            <p>Get the support and examination preparation you need to achieve your academic goals.</p>
+            <a href="#enrol" data-programme="GCE">Enquire now →</a>
+          </article>
+
+          <article class="programme-card reveal">
+            <div class="card-number">05</div>
+            <div class="programme-icon">&#10024;</div>
+            <h3>POST-UTME</h3>
+            <p>Get prepared for the next stage of your university admission journey.</p>
+            <a href="#enrol" data-programme="Post-UTME">Enquire now →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning experience -->
+    <section class="learning-section section-padding" id="learning">
+      <div class="container learning-grid">
+
+        <div class="learning-copy reveal">
+          <span class="section-label">THE EMMY-NET EXPERIENCE</span>
+          <h2>More Than Lessons. A Better Learning Journey.</h2>
+
+          <p>
+            Learning is about understanding, asking questions,
+            practising and building confidence.
+          </p>
+
+          <div class="learning-feature">
+            <span>01</span>
+            <div>
+              <h3>Guided Learning</h3>
+              <p>Learn with structured teaching and academic guidance.</p>
+            </div>
+          </div>
+
+          <div class="learning-feature">
+            <span>02</span>
+            <div>
+              <h3>Examination Preparation</h3>
+              <p>Focus on the knowledge and practice needed for examinations.</p>
+            </div>
+          </div>
+
+          <div class="learning-feature">
+            <span>03</span>
+            <div>
+              <h3>Student Development</h3>
+              <p>Build confidence and develop better learning habits.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="learning-visual reveal">
+          <img src="classroom-learning.svg"
+            alt="Teacher guiding students during a classroom lesson">
+
+          <div class="visual-caption">
+            <span>THE POWER OF LEARNING</span>
+            <strong>Every lesson brings you closer.</strong>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Three steps -->
+    <section class="steps-section section-padding">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">GETTING STARTED</span>
+          <h2>Your Learning Journey Starts Here.</h2>
+        </div>
+
+        <div class="steps-grid">
+
+          <div class="step-card reveal">
+            <span>01</span>
+            <h3>Choose a Programme</h3>
+            <p>Select the examination preparation programme you need.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span>02</span>
+            <h3>Make an Enquiry</h3>
+            <p>Contact the learning centre to ask about available classes.</p>
+          </div>
+
+          <div class="step-card reveal">
+            <span>03</span>
+            <h3>Begin Learning</h3>
+            <p>Confirm your enrolment details and get started.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Tuition -->
+    <section class="tuition-section section-padding">
+      <div class="container">
+        <div class="tuition-box reveal">
+
+          <div>
+            <span class="section-label">MONTHLY PAYMENT</span>
+            <h2>Invest in Your Education.</h2>
+            <p>Contact our team for details about monthly payments.</p>
+          </div>
+
+          <div class="price">
+            <span>Monthly payment</span>
+            <strong>₦10,000</strong>
+            <a href="#enrol" class="button button-gold">Enquire About Enrolment</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section section-padding" id="faq">
+      <div class="container faq-container">
+
+        <div class="section-heading reveal">
+          <span class="section-label">FREQUENTLY ASKED QUESTIONS</span>
+          <h2>Questions About Learning With Us?</h2>
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary>Which examinations do you prepare students for?</summary>
+            <p>Our listed programmes include JAMB, WAEC, NECO, GCE and Post-UTME.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How much is the monthly payment?</summary>
+            <p>The monthly payment is ₦10,000. Please confirm the current amount before enrolling.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How can I enquire about joining?</summary>
+            <p>Complete the enquiry form below to prepare a message for the learning centre.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I know the class timetable?</summary>
+            <p>Contact the learning centre to confirm the current class timetable and availability.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Enquiry -->
+    <section class="enrol-section section-padding" id="enrol">
+      <div class="container enrol-grid">
+
+        <div class="enrol-copy reveal">
+          <span class="section-label">TAKE THE NEXT STEP</span>
+          <h2>Let's Begin Your Learning Journey.</h2>
+          <p>
+            Interested in joining EMMY-NET? Send an enquiry
+            and the learning centre can follow up with you.
+          </p>
+        </div>
+
+        <form class="enrol-form reveal" id="enrolForm">
+
+          <label for="studentName">Your full name</label>
+          <input type="text" id="studentName" name="studentName"
+            placeholder="Enter your name" required>
+
+          <label for="studentEmail">Email address</label>
+          <input type="email" id="studentEmail" name="studentEmail"
+            placeholder="Enter your email" required>
+
+          <label for="studentPhone">Phone number</label>
+          <input type="tel" id="studentPhone" name="studentPhone"
+            placeholder="Enter your phone number" required>
+
+          <label for="programme">Programme of interest</label>
+          <select id="programme" name="programme" required>
+            <option value="">Choose a programme</option>
+            <option>JAMB / UTME</option>
+            <option>WAEC</option>
+            <option>NECO</option>
+            <option>GCE</option>
+            <option>Post-UTME</option>
+          </select>
+
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="4"
+            placeholder="Tell us what you would like to know"></textarea>
+
+          <button type="submit" class="button button-dark">
+            Prepare My Enquiry →
+          </button>
+
+          <p class="form-note">
+            This form prepares an email on your device. It does not
+            automatically submit or store your information.
+          </p>
+
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+
+      <a href="#home" class="logo footer-logo">
+        <span class="logo-icon">E</span>
+        <span>EMMY-NET <small>LEARNING CENTRE</small></span>
+      </a>
+
+      <p>Empowering students through learning and preparation.</p>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#enrol">Enquiries</a>
+      </div>
+
+      <div class="footer-bottom">
+        Â© <span id="year"></span> EMMY-NET Learning Centre. All rights reserved.
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,9 @@
+﻿EMMY-NET MEDIA ASSETS
+
+Add these real media files to the project root:
+- classroom.mp4
+- classroom-poster.jpg
+- classroom-learning.jpg
+
+Do not rename unrelated files to these names.
+The MP4 should show a real moving teacher teaching in a classroom.

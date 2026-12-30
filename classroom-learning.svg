@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#dceeff"/>
+    <stop offset="1" stop-color="#f7faff"/>
+  </linearGradient>
+</defs>
+<rect width="900" height="620" rx="28" fill="url(#bg)"/>
+<rect x="70" y="55" width="760" height="360" rx="18" fill="#fff"/>
+<rect x="105" y="85" width="690" height="285" rx="10" fill="#173b62"/>
+<text x="450" y="145" text-anchor="middle" fill="#fff" font-size="28" font-family="Arial" font-weight="bold">TODAY'S LESSON</text>
+<text x="450" y="205" text-anchor="middle" fill="#f5d47a" font-size="35" font-family="Arial">Learn • Practise • Achieve</text>
+<path d="M190 300 H710" stroke="#fff" stroke-width="3" opacity=".5"/>
+<rect x="0" y="415" width="900" height="205" fill="#d5e5f3"/>
+<rect x="115" y="485" width="670" height="24" rx="8" fill="#9b6b43"/>
+<rect x="150" y="505" width="18" height="115" fill="#765035"/>
+<rect x="730" y="505" width="18" height="115" fill="#765035"/>
+<circle cx="450" cy="285" r="42" fill="#8d573b"/>
+<path d="M405 275 Q450 205 495 275" fill="#252b37"/>
+<path d="M390 330 Q450 300 510 330 L540 465 H360Z" fill="#1c4770"/>
+<rect x="415" y="350" width="70" height="100" rx="8" fill="#fff"/>
+<circle cx="240" cy="430" r="30" fill="#75452f"/>
+<path d="M210 425 Q240 375 270 425" fill="#171b25"/>
+<path d="M190 465 Q240 440 290 465 L305 535 H175Z" fill="#e8eef5"/>
+<circle cx="660" cy="430" r="30" fill="#9b6247"/>
+<path d="M630 425 Q660 375 690 425" fill="#171b25"/>
+<path d="M610 465 Q660 440 710 465 L725 535 H595Z" fill="#e8eef5"/>
+<text x="450" y="585" text-anchor="middle" fill="#173b62" font-size="23" font-family="Arial" font-weight="bold">EMMY-NET LEARNING CENTRE</text>
+</svg>
