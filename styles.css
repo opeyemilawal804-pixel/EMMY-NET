@@ -1035,3 +1035,70 @@ button, input, select, textarea {
     height: 280px;
   }
 }
+
+/* EMMY-NET CONTACT SECTION */
+.emmy-contact {
+  padding: 85px 6%;
+  background: #f2f7fc;
+  color: #173b62;
+}
+.emmy-contact-inner {
+  max-width: 1150px;
+  margin: auto;
+  text-align: center;
+}
+.emmy-contact-label {
+  color: #bd9141;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+.emmy-contact h2 {
+  font-size: clamp(30px, 4vw, 45px);
+  margin: 15px 0;
+}
+.emmy-contact-inner > p {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  line-height: 1.8;
+  color: #52677c;
+}
+.emmy-contact-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.emmy-contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 30px 18px;
+  background: white;
+  border: 1px solid #e1eaf3;
+  border-radius: 16px;
+  text-decoration: none;
+  color: #173b62;
+  transition: transform .25s, box-shadow .25s;
+}
+.emmy-contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(23,59,98,.12);
+}
+.emmy-contact-card span {
+  color: #bd9141;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+.emmy-contact-card strong {
+  font-size: 19px;
+  overflow-wrap: anywhere;
+}
+.emmy-contact-card small {
+  color: #64788b;
+}
+@media(max-width:700px) {
+  .emmy-contact-details {
+    grid-template-columns: 1fr;
+  }
+}
